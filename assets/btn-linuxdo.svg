@@ -16,5 +16,5 @@
   <circle cx="36.4" cy="26" r="1.0" fill="#FFFFFF" opacity="0.48000000000000004"/>
   <circle cx="89.4" cy="31" r="1.2999999999999998" fill="#FFFFFF" opacity="0.18"/>
   <g transform="translate(7.50 7.50) scale(0.2500)"><circle cx="50" cy="50" r="45" fill="#EFEFEF"/><path d="M50,92.3c16.64,0,31.03-9.61,37.94-23.57H12.06c6.91,13.97,21.3,23.57,37.94,23.57Z" fill="#FEB005"/><path d="M50,7.7c-16.64,0-31.03,9.61-37.94,23.57h75.88c-6.91-13.97-21.3-23.57-37.94-23.57Z" fill="#1E1E20"/></g>
-  <text x="44" y="25.4" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#EDE9FF" textLength="76" lengthAdjust="spacingAndGlyphs">LINUX DO</text>
+  <text x="44" y="25.4" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFC53D" textLength="76" lengthAdjust="spacingAndGlyphs">LINUX DO</text>
 </svg>

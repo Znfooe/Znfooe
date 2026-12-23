@@ -16,7 +16,7 @@
   <circle cx="206.1" cy="20" r="1.0" fill="#FFFFFF" opacity="0.48000000000000004"/>
   <circle cx="6.1" cy="27" r="1.2999999999999998" fill="#FFFFFF" opacity="0.18"/>
   <circle cx="21" cy="19.0" r="10" fill="#FFFFFF"/><g transform="translate(15.60 13.60) scale(0.4500)" fill="none" stroke="#4F8CFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></g>
-  <text x="42" y="23.68" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#EDE9FF" textLength="35" lengthAdjust="spacingAndGlyphs">HOME</text>
+  <text x="42" y="23.68" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7FB4FF" textLength="35" lengthAdjust="spacingAndGlyphs">HOME</text>
   <line x1="89" y1="7" x2="89" y2="31" stroke="url(#g)" stroke-width="1.5" stroke-opacity="0.7"/>
-  <text x="103" y="23.68" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#EDE9FF" textLength="144" lengthAdjust="spacingAndGlyphs">GITHUB.COM/ZNFOOE</text>
+  <text x="103" y="23.68" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#7FB4FF" textLength="144" lengthAdjust="spacingAndGlyphs">GITHUB.COM/ZNFOOE</text>
 </svg>

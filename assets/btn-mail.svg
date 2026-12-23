@@ -16,7 +16,7 @@
   <circle cx="209.6" cy="20" r="1.0" fill="#FFFFFF" opacity="0.48000000000000004"/>
   <circle cx="14.6" cy="27" r="1.2999999999999998" fill="#FFFFFF" opacity="0.18"/>
   <circle cx="21" cy="19.0" r="10" fill="#FFFFFF"/><g transform="translate(15.00 13.00) scale(0.5000)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#EA4335"/></g>
-  <text x="42" y="23.68" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#EDE9FF" textLength="35" lengthAdjust="spacingAndGlyphs">MAIL</text>
+  <text x="42" y="23.68" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#C4A6FF" textLength="35" lengthAdjust="spacingAndGlyphs">MAIL</text>
   <line x1="89" y1="7" x2="89" y2="31" stroke="url(#g)" stroke-width="1.5" stroke-opacity="0.7"/>
-  <text x="103" y="23.68" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#EDE9FF" textLength="139" lengthAdjust="spacingAndGlyphs">ZNFOOE@GMAIL.COM</text>
+  <text x="103" y="23.68" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#C4A6FF" textLength="139" lengthAdjust="spacingAndGlyphs">ZNFOOE@GMAIL.COM</text>
 </svg>

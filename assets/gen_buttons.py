@@ -14,7 +14,14 @@ from pathlib import Path
 NAVY = "#0B0D24"        # button background (deep night sky)
 BLUE = "#4F8CFF"        # border gradient start
 PURPLE = "#A855F7"      # border gradient end
-TEXT = "#EDE9FF"        # label text
+TEXT = "#EDE9FF"        # default label text
+# Label colours: HOME / MAIL were picked to sit in the blue-purple theme,
+# the rest are the brands' own colours lifted a little so they read on navy.
+HOME_TEXT = "#7FB4FF"
+MAIL_TEXT = "#C4A6FF"
+BILIBILI_TEXT = "#FF85AD"
+LINUXDO_TEXT = "#FFC53D"
+AFDIAN_TEXT = "#B98AFF"
 WHITE = "#FFFFFF"
 FONT = "Segoe UI, Arial, sans-serif"
 OUT = Path(__file__).resolve().parent
@@ -108,7 +115,7 @@ def header(width, height, label):
   </defs>"""
 
 
-def pill(filename, icon_name, label, height=40):
+def pill(filename, icon_name, label, height=40, text_color=TEXT):
     """Round button with a gradient outline (second row of the screenshot)."""
     size = 15
     text_w = round(text_width(label, size))
@@ -118,14 +125,14 @@ def pill(filename, icon_name, label, height=40):
   <rect x="1" y="1" width="{width-2}" height="{height-2}" rx="{(height-2)/2}" fill="{NAVY}" stroke="url(#g)" stroke-width="1.5"/>
   {stars(width, height)}
   {icon(icon_name, pad_left + 12, height / 2)}
-  <text x="{pad_left + 24 + gap}" y="{height/2 + size*0.36}" font-family="{FONT}" font-size="{size}" font-weight="700" fill="{TEXT}" textLength="{text_w}" lengthAdjust="spacingAndGlyphs">{label}</text>
+  <text x="{pad_left + 24 + gap}" y="{height/2 + size*0.36}" font-family="{FONT}" font-size="{size}" font-weight="700" fill="{text_color}" textLength="{text_w}" lengthAdjust="spacingAndGlyphs">{label}</text>
 </svg>
 """
     (OUT / filename).write_text(svg, encoding="utf-8")
     return width
 
 
-def bar(filename, icon_name, label, message, height=38):
+def bar(filename, icon_name, label, message, height=38, text_color=TEXT):
     """Rectangular two-part button (first row of the screenshot)."""
     size = 13
     label_w = round(text_width(label, size))
@@ -141,9 +148,9 @@ def bar(filename, icon_name, label, message, height=38):
   <rect x="1" y="1" width="{width-2}" height="{height-2}" rx="4" fill="{NAVY}" stroke="url(#g)" stroke-width="1.5"/>
   {stars(width, height)}
   {icon(icon_name, icon_cx, cy, r=10, icon_size=12)}
-  <text x="{label_x}" y="{cy + size*0.36}" font-family="{FONT}" font-size="{size}" font-weight="700" fill="{TEXT}" textLength="{label_w}" lengthAdjust="spacingAndGlyphs">{label}</text>
+  <text x="{label_x}" y="{cy + size*0.36}" font-family="{FONT}" font-size="{size}" font-weight="700" fill="{text_color}" textLength="{label_w}" lengthAdjust="spacingAndGlyphs">{label}</text>
   <line x1="{mid_x}" y1="7" x2="{mid_x}" y2="{height-7}" stroke="url(#g)" stroke-width="1.5" stroke-opacity="0.7"/>
-  <text x="{message_x}" y="{cy + size*0.36}" font-family="{FONT}" font-size="{size}" font-weight="700" fill="{TEXT}" textLength="{message_w}" lengthAdjust="spacingAndGlyphs">{message}</text>
+  <text x="{message_x}" y="{cy + size*0.36}" font-family="{FONT}" font-size="{size}" font-weight="700" fill="{text_color}" textLength="{message_w}" lengthAdjust="spacingAndGlyphs">{message}</text>
 </svg>
 """
     (OUT / filename).write_text(svg, encoding="utf-8")
@@ -152,11 +159,11 @@ def bar(filename, icon_name, label, message, height=38):
 
 if __name__ == "__main__":
     made = [
-        ("btn-home.svg", bar("btn-home.svg", "home", "HOME", "GITHUB.COM/ZNFOOE")),
-        ("btn-mail.svg", bar("btn-mail.svg", "gmail", "MAIL", "ZNFOOE@GMAIL.COM")),
-        ("btn-bilibili.svg", pill("btn-bilibili.svg", "bilibili", "哔哩哔哩 BILIBILI")),
-        ("btn-linuxdo.svg", pill("btn-linuxdo.svg", "linuxdo", "LINUX DO")),
-        ("btn-afdian.svg", pill("btn-afdian.svg", "afdian", "爱发电 AFDIAN")),
+        ("btn-home.svg", bar("btn-home.svg", "home", "HOME", "GITHUB.COM/ZNFOOE", text_color=HOME_TEXT)),
+        ("btn-mail.svg", bar("btn-mail.svg", "gmail", "MAIL", "ZNFOOE@GMAIL.COM", text_color=MAIL_TEXT)),
+        ("btn-bilibili.svg", pill("btn-bilibili.svg", "bilibili", "哔哩哔哩 BILIBILI", text_color=BILIBILI_TEXT)),
+        ("btn-linuxdo.svg", pill("btn-linuxdo.svg", "linuxdo", "LINUX DO", text_color=LINUXDO_TEXT)),
+        ("btn-afdian.svg", pill("btn-afdian.svg", "afdian", "爱发电 AFDIAN", text_color=AFDIAN_TEXT)),
     ]
     for name, width in made:
         print(f"{name:18s} width={width}")
