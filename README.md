@@ -1,11 +1,11 @@
-<h1 align="center">Hi，我是 Znfooe 👋</h1>
+<div align="center">
 
+<!-- 顶部横幅：左边是名字，右边是会动、会眨眼的代码小猫 -->
+<img src="assets/banner.svg" width="880" alt="Znfooe 哈基米南北绿豆" />
 <!-- 打字机：AI 圈热梗，逐字打出、删掉、再换下一句 -->
 <p align="center">
   <img src="assets/typing.svg" alt="AI 圈热梗" />
 </p>
-
-<div align="center">
 
 <!-- 第一行：主页 / 邮箱 -->
 <p>
