@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="36" viewBox="0 0 132 36" role="img" aria-label="MY BLOG">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="132" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4F8CFF"/><stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="130" height="34" rx="17.0" fill="#0C0C12" stroke="url(#g)" stroke-width="1.5"/>
+  <text x="66.0" y="22.68" text-anchor="middle" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#EDE9FF">MY BLOG</text>
+</svg>

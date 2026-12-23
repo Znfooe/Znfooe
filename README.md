@@ -27,6 +27,17 @@
 
 <img src="assets/code-card.svg" width="660" alt="const znfooe = { ... }" />
 
+<!-- 博客友链 -->
+<p><img src="assets/divider-blog.svg" alt="MY BLOG" /></p>
+
+<p>
+  <a href="https://blog.znfooe.top/"><img src="assets/btn-blog.svg" alt="Znfooe友链" /></a>
+</p>
+
+<p>
+  <a href="https://blog.znfooe.top/"><img src="assets/site/blog-home.jpg" width="760" alt="Shirone × Znfooe 博客首页" /></a>
+</p>
+
 <!-- 我的网站：中大纺织供应链 -->
 <p><img src="assets/divider-site.svg" alt="MY WEBSITE" /></p>
 
