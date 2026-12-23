@@ -27,4 +27,19 @@
 
 <img src="assets/code-card.svg" width="660" alt="const znfooe = { ... }" />
 
+<!-- 我的网站：中大纺织供应链 -->
+<p><img src="assets/divider-site.svg" alt="MY WEBSITE" /></p>
+
+<p>
+  <a href="https://stsc.znfooe.top/"><img src="assets/btn-stsc.svg" alt="中大纺织供应链" /></a>
+</p>
+
+<p>
+  <a href="https://stsc.znfooe.top/"><img src="assets/site/stsc-home.jpg" width="760" alt="Sinoda 纺织供应链 首页" /></a>
+</p>
+
+<p>
+  <a href="https://stsc.znfooe.top/zh/about/"><img src="assets/site/stsc-about.jpg" width="760" alt="关于 Sinoda 纺织供应链" /></a>
+</p>
+
 </div>

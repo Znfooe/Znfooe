@@ -8,6 +8,7 @@ Brand shapes come from simple-icons (assets/brand_paths.json, CC0).
 The LINUX DO logo is its own three-colour disc, so it is drawn directly.
 """
 
+import base64
 import json
 from pathlib import Path
 
@@ -157,6 +158,36 @@ def bar(filename, icon_name, label, message, height=38, text_color=TEXT):
     return width
 
 
+def site_pill(filename, label, height=44):
+    """Larger pill for the STSC website, carrying the site's own logo mark."""
+    logo = base64.b64encode((OUT / "site" / "sinoda-logo.png").read_bytes()).decode()
+    size = 16
+    text_w = round(text_width(label, size))
+    pad_left, gap, pad_right = 10, 14, 24
+    width = pad_left + 28 + gap + text_w + pad_right
+    cx, cy = pad_left + 14, height / 2
+    logo_h = 30                      # logo is 180x48; only the "S" mark is shown
+    logo_w = logo_h * 180 / 48
+    mark_cx = 40 * logo_h / 48       # centre of the mark inside the scaled logo
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{label}">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="{width}" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="{BLUE}"/>
+      <stop offset="1" stop-color="{PURPLE}"/>
+    </linearGradient>
+    <clipPath id="c"><circle cx="{cx}" cy="{cy}" r="14"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="{width-2}" height="{height-2}" rx="{(height-2)/2}" fill="{NAVY}" stroke="url(#g)" stroke-width="1.5"/>
+  {stars(width, height, 11)}
+  <circle cx="{cx}" cy="{cy}" r="14" fill="{WHITE}"/>
+  <image x="{cx - mark_cx:.2f}" y="{cy - logo_h/2:.2f}" width="{logo_w:.2f}" height="{logo_h}" clip-path="url(#c)" xlink:href="data:image/png;base64,{logo}"/>
+  <text x="{pad_left + 28 + gap}" y="{cy + size*0.36}" font-family="{FONT}" font-size="{size}" font-weight="700" fill="#F0C75E" textLength="{text_w}" lengthAdjust="spacingAndGlyphs">{label}</text>
+</svg>
+"""
+    (OUT / filename).write_text(svg, encoding="utf-8")
+    return width
+
+
 if __name__ == "__main__":
     made = [
         ("btn-home.svg", bar("btn-home.svg", "home", "HOME", "GITHUB.COM/ZNFOOE", text_color=HOME_TEXT)),
@@ -165,5 +196,6 @@ if __name__ == "__main__":
         ("btn-linuxdo.svg", pill("btn-linuxdo.svg", "linuxdo", "LINUX DO", text_color=LINUXDO_TEXT)),
         ("btn-afdian.svg", pill("btn-afdian.svg", "afdian", "爱发电 AFDIAN", text_color=AFDIAN_TEXT)),
     ]
+    made.append(("btn-stsc.svg", site_pill("btn-stsc.svg", "中大纺织供应链")))
     for name, width in made:
         print(f"{name:18s} width={width}")

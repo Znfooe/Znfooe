@@ -166,4 +166,5 @@ if __name__ == "__main__":
     svg, w, h = render()
     (OUT / "code-card.svg").write_text(svg, encoding="utf-8")
     divider("ABOUT ME", "divider-about.svg")
+    divider("MY WEBSITE", "divider-site.svg")
     print(f"code-card.svg width={w} height={h}")
