@@ -11,7 +11,7 @@
 <!-- 第二行：社交平台 -->
 <p>
   <a href="https://space.bilibili.com/1385099245"><img src="assets/btn-bilibili.svg" alt="哔哩哔哩" /></a>
-  <a href="https://linux.do/u/znfooe"><img src="assets/btn-linuxdo.svg" alt="LINUX DO" /></a>
+  <a href="https://linux.do/u/znfooe/activity/portfolio"><img src="assets/btn-linuxdo.svg" alt="LINUX DO" /></a>
   <a href="https://afdian.com/u/5280fc70322811f0822152540025c377"><img src="assets/btn-afdian.svg" alt="爱发电" /></a>
 </p>
 
