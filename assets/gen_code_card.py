@@ -141,23 +141,22 @@ def render():
 
 
 def divider(title, filename):
-    """A centred section title with a gradient line on each side (width 420)."""
-    width, height = 420, 30
-    size = 13
-    text_w = round(sum(SIZE * (1.0 if ord(c) > 0x2E80 else 0.62) for c in title) * size / SIZE)
-    gap = 14
+    """A section title as a black pill with a gradient outline.
+
+    A pill is used because the README can be shown on a white page (light mode),
+    where plain light-coloured text would disappear.
+    """
+    size, spacing, pad = 13, 3, 26
+    text_w = round(sum((1.0 if ord(c) > 0x2E80 else 0.68) * size + spacing for c in title) - spacing)
+    width, height = text_w + pad * 2, 36
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{title}">
   <defs>
-    <linearGradient id="l" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="{BLUE}" stop-opacity="0"/><stop offset="1" stop-color="{PURPLE}"/>
-    </linearGradient>
-    <linearGradient id="r" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="{BLUE}"/><stop offset="1" stop-color="{PURPLE}" stop-opacity="0"/>
+    <linearGradient id="g" x1="0" y1="0" x2="{width}" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="{BLUE}"/><stop offset="1" stop-color="{PURPLE}"/>
     </linearGradient>
   </defs>
-  <rect x="40" y="{height/2 - 0.5}" width="{width/2 - gap - text_w/2 - 40}" height="1" fill="url(#l)"/>
-  <rect x="{width/2 + gap + text_w/2}" y="{height/2 - 0.5}" width="{width/2 - gap - text_w/2 - 40}" height="1" fill="url(#r)"/>
-  <text x="{width/2}" y="{height/2 + size*0.36}" text-anchor="middle" font-family="{FONT}" font-size="{size}" font-weight="700" letter-spacing="3" fill="{PLAIN}">{esc(title)}</text>
+  <rect x="1" y="1" width="{width-2}" height="{height-2}" rx="{(height-2)/2}" fill="{NAVY}" stroke="url(#g)" stroke-width="1.5"/>
+  <text x="{width/2}" y="{height/2 + size*0.36}" text-anchor="middle" font-family="{FONT}" font-size="{size}" font-weight="700" letter-spacing="{spacing}" fill="{PLAIN}">{esc(title)}</text>
 </svg>
 """
     (OUT / filename).write_text(svg, encoding="utf-8")
