@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="265" height="38" viewBox="0 0 265 38" role="img" aria-label="HOME GITHUB.COM/ZNFOOE">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="265" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4F8CFF"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="263" height="36" rx="4" fill="#0B0D24" stroke="url(#g)" stroke-width="1.5"/>
+  <circle cx="88.2" cy="15" r="0.7" fill="#FFFFFF" opacity="0.18"/>
+  <circle cx="141.2" cy="22" r="1.0" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="194.2" cy="29" r="1.2999999999999998" fill="#FFFFFF" opacity="0.38"/>
+  <circle cx="247.2" cy="14" r="0.7" fill="#FFFFFF" opacity="0.48000000000000004"/>
+  <circle cx="47.1" cy="21" r="1.0" fill="#FFFFFF" opacity="0.18"/>
+  <circle cx="100.1" cy="28" r="1.2999999999999998" fill="#FFFFFF" opacity="0.28"/>
+  <circle cx="153.1" cy="13" r="0.7" fill="#FFFFFF" opacity="0.38"/>
+  <circle cx="206.1" cy="20" r="1.0" fill="#FFFFFF" opacity="0.48000000000000004"/>
+  <circle cx="6.1" cy="27" r="1.2999999999999998" fill="#FFFFFF" opacity="0.18"/>
+  <circle cx="21" cy="19.0" r="10" fill="#FFFFFF"/><path d="M14 18.0 L21 11.0 L28 18.0 V26.0 H14 Z" fill="#4F8CFF"/>
+  <text x="42" y="23.68" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#EDE9FF" textLength="35" lengthAdjust="spacingAndGlyphs">HOME</text>
+  <line x1="89" y1="7" x2="89" y2="31" stroke="url(#g)" stroke-width="1.5" stroke-opacity="0.7"/>
+  <text x="103" y="23.68" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#EDE9FF" textLength="144" lengthAdjust="spacingAndGlyphs">GITHUB.COM/ZNFOOE</text>
+</svg>

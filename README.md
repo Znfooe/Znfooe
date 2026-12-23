@@ -1,0 +1,25 @@
+<h1 align="center">Hi，我是 Znfooe 👋</h1>
+
+<div align="center">
+
+<!-- 第一行：主页 / 邮箱 -->
+<p>
+  <a href="https://github.com/Znfooe"><img src="assets/btn-home.svg" alt="HOME" /></a>
+  <a href="mailto:znfooe@gmail.com"><img src="assets/btn-mail.svg" alt="MAIL" /></a>
+</p>
+
+<!-- 第二行：社交平台 -->
+<p>
+  <a href="https://space.bilibili.com/1385099245"><img src="assets/btn-bilibili.svg" alt="哔哩哔哩" /></a>
+  <a href="https://linux.do/u/znfooe"><img src="assets/btn-linuxdo.svg" alt="LINUX DO" /></a>
+  <a href="https://afdian.com/u/5280fc70322811f0822152540025c377"><img src="assets/btn-afdian.svg" alt="爱发电" /></a>
+</p>
+
+<!-- 第三行：数据徽章（自动更新） -->
+<p>
+  <a href="https://github.com/Znfooe?tab=repositories"><img src="https://img.shields.io/github/stars/Znfooe?affiliations=OWNER&style=for-the-badge&label=Total%20Stars&labelColor=0B0D24&color=5B8CFF&logo=star" alt="Total Stars" /></a>
+  <a href="https://github.com/Znfooe?tab=followers"><img src="https://img.shields.io/github/followers/Znfooe?style=for-the-badge&label=Followers&labelColor=0B0D24&color=9B6CF6&logo=github" alt="Followers" /></a>
+  <a href="https://github.com/Znfooe"><img src="https://komarev.com/tpw/?username=Znfooe&style=for-the-badge&label=Profile%20Views&labelColor=0B0D24&color=blueviolet" alt="Profile Views" /></a>
+</p>
+
+</div>
