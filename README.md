@@ -41,7 +41,7 @@
 </p>
 
 <p>
-  <a href="https://blog.znfooe.top/"><img src="assets/site/blog-home.jpg" width="760" alt="Shirone × Znfooe 博客首页" /></a>
+  <a href="https://blog.znfooe.top/"><img src="assets/frame-blog-home.svg" width="760" alt="Shirone × Znfooe 博客首页" /></a>
 </p>
 
 <!-- 我的网站：中大纺织供应链 -->
@@ -52,11 +52,11 @@
 </p>
 
 <p>
-  <a href="https://stsc.znfooe.top/"><img src="assets/site/stsc-home.jpg" width="760" alt="Sinoda 纺织供应链 首页" /></a>
+  <a href="https://stsc.znfooe.top/"><img src="assets/frame-stsc-home.svg" width="760" alt="Sinoda 纺织供应链 首页" /></a>
 </p>
 
 <p>
-  <a href="https://stsc.znfooe.top/zh/about/"><img src="assets/site/stsc-about.jpg" width="760" alt="关于 Sinoda 纺织供应链" /></a>
+  <a href="https://stsc.znfooe.top/zh/about/"><img src="assets/frame-stsc-about.svg" width="760" alt="关于 Sinoda 纺织供应链" /></a>
 </p>
 
 </div>
