@@ -166,9 +166,12 @@ def site_pill(filename, label, height=44):
     pad_left, gap, pad_right = 10, 14, 24
     width = pad_left + 28 + gap + text_w + pad_right
     cx, cy = pad_left + 14, height / 2
-    logo_h = 30                      # logo is 180x48; only the "S" mark is shown
-    logo_w = logo_h * 180 / 48
-    mark_cx = 40 * logo_h / 48       # centre of the mark inside the scaled logo
+    # sinoda-logo.png is 360x126 and holds the "S" mark plus the wordmark.
+    # Only the mark is shown: its box is x 40-98, y 25-91 (centre 69.5, 58.5).
+    mark_h = 20
+    s = mark_h / 67
+    logo_w, logo_h = 360 * s, 126 * s
+    img_x, img_y = cx - 69.5 * s, cy - 58.5 * s
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{label}">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="{width}" y2="0" gradientUnits="userSpaceOnUse">
@@ -180,7 +183,7 @@ def site_pill(filename, label, height=44):
   <rect x="1" y="1" width="{width-2}" height="{height-2}" rx="{(height-2)/2}" fill="{NAVY}" stroke="url(#g)" stroke-width="1.5"/>
   {stars(width, height, 11)}
   <circle cx="{cx}" cy="{cy}" r="14" fill="{WHITE}"/>
-  <image x="{cx - mark_cx:.2f}" y="{cy - logo_h/2:.2f}" width="{logo_w:.2f}" height="{logo_h}" clip-path="url(#c)" xlink:href="data:image/png;base64,{logo}"/>
+  <image x="{img_x:.2f}" y="{img_y:.2f}" width="{logo_w:.2f}" height="{logo_h}" clip-path="url(#c)" xlink:href="data:image/png;base64,{logo}"/>
   <text x="{pad_left + 28 + gap}" y="{cy + size*0.36}" font-family="{FONT}" font-size="{size}" font-weight="700" fill="#F0C75E" textLength="{text_w}" lengthAdjust="spacingAndGlyphs">{label}</text>
 </svg>
 """
