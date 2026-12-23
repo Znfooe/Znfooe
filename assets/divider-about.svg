@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="30" viewBox="0 0 420 30" role="img" aria-label="ABOUT ME">
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4F8CFF" stop-opacity="0"/><stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="r" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4F8CFF"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="14.5" width="124.0" height="1" fill="url(#l)"/>
+  <rect x="256.0" y="14.5" width="124.0" height="1" fill="url(#r)"/>
+  <text x="210.0" y="19.68" text-anchor="middle" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#EDE9FF">ABOUT ME</text>
+</svg>

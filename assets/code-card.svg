@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="662" height="344" viewBox="0 0 662 344" role="img" aria-label="znfooe.js: 关于 Znfooe">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="662" y2="344" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4F8CFF"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+    <radialGradient id="g1" cx="0.15" cy="0" r="0.8"><stop offset="0" stop-color="#4F8CFF" stop-opacity="0.28"/><stop offset="1" stop-color="#4F8CFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="1" cy="1" r="0.8"><stop offset="0" stop-color="#A855F7" stop-opacity="0.34"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="660" height="342" rx="12" fill="#0C0C12" stroke="url(#b)" stroke-width="1.5"/>
+  <circle cx="49" cy="31" r="0.6" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="146" cy="84" r="0.95" fill="#FFFFFF" opacity="0.085"/>
+  <circle cx="243" cy="137" r="1.2999999999999998" fill="#FFFFFF" opacity="0.12000000000000001"/>
+  <circle cx="340" cy="190" r="0.6" fill="#FFFFFF" opacity="0.15500000000000003"/>
+  <circle cx="437" cy="243" r="0.95" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="534" cy="296" r="1.2999999999999998" fill="#FFFFFF" opacity="0.085"/>
+  <circle cx="631" cy="21" r="0.6" fill="#FFFFFF" opacity="0.12000000000000001"/>
+  <circle cx="82" cy="74" r="0.95" fill="#FFFFFF" opacity="0.15500000000000003"/>
+  <circle cx="179" cy="127" r="1.2999999999999998" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="276" cy="180" r="0.6" fill="#FFFFFF" opacity="0.085"/>
+  <circle cx="373" cy="233" r="0.95" fill="#FFFFFF" opacity="0.12000000000000001"/>
+  <circle cx="470" cy="286" r="1.2999999999999998" fill="#FFFFFF" opacity="0.15500000000000003"/>
+  <circle cx="567" cy="11" r="0.6" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="18" cy="64" r="0.95" fill="#FFFFFF" opacity="0.085"/>
+  <circle cx="115" cy="117" r="1.2999999999999998" fill="#FFFFFF" opacity="0.12000000000000001"/>
+  <circle cx="212" cy="170" r="0.6" fill="#FFFFFF" opacity="0.15500000000000003"/>
+  <circle cx="309" cy="223" r="0.95" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="406" cy="276" r="1.2999999999999998" fill="#FFFFFF" opacity="0.085"/>
+  <circle cx="503" cy="329" r="0.6" fill="#FFFFFF" opacity="0.12000000000000001"/>
+  <circle cx="600" cy="54" r="0.95" fill="#FFFFFF" opacity="0.15500000000000003"/>
+  <circle cx="51" cy="107" r="1.2999999999999998" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="148" cy="160" r="0.6" fill="#FFFFFF" opacity="0.085"/>
+  <circle cx="245" cy="213" r="0.95" fill="#FFFFFF" opacity="0.12000000000000001"/>
+  <circle cx="342" cy="266" r="1.2999999999999998" fill="#FFFFFF" opacity="0.15500000000000003"/>
+  <circle cx="439" cy="319" r="0.6" fill="#FFFFFF" opacity="0.05"/>
+  <circle cx="536" cy="44" r="0.95" fill="#FFFFFF" opacity="0.085"/>
+  <circle cx="32" cy="23.0" r="6.5" fill="#FF5F57"/>
+  <circle cx="52" cy="23.0" r="6.5" fill="#FEBC2E"/>
+  <circle cx="72" cy="23.0" r="6.5" fill="#28C840"/>
+  <text x="331.0" y="27.5" text-anchor="middle" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="12.5" fill="#EDE9FF" fill-opacity="0.75">znfooe.js</text>
+  <line x1="0" y1="46" x2="662" y2="46" stroke="url(#b)" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="30" y="85.04" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#A855F7">const </tspan><tspan fill="#82AAFF">znfooe</tspan><tspan fill="#89DDFF"> = {</tspan></text>
+  <text x="30" y="113.04" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#89DDFF">  whoami:     [</tspan><tspan fill="#C4A6FF">"软件技术"</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#C4A6FF">"CSGO2 军校毕业"</tspan><tspan fill="#89DDFF">],</tspan></text>
+  <text x="30" y="141.04" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#89DDFF">  ai:         [</tspan><tspan fill="#C4A6FF">"Codex 深度使用者"</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#C4A6FF">"Vibe 2 年经验"</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#C4A6FF">"独立开发者"</tspan><tspan fill="#89DDFF">],</tspan></text>
+  <text x="30" y="169.04" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#89DDFF">  stack:      [</tspan><tspan fill="#C4A6FF">"Rust 全栈开发"</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#C4A6FF">"Java 老本行"</tspan><tspan fill="#89DDFF">],</tspan></text>
+  <text x="30" y="197.04" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#89DDFF">  building:   [</tspan><tspan fill="#C4A6FF">"搭建一些框架"</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#C4A6FF">"设计一些规范"</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#C4A6FF">"创造一些 BUG"</tspan><tspan fill="#89DDFF">],</tspan></text>
+  <text x="30" y="225.04" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#89DDFF">  shipping:   [</tspan><tspan fill="#C4A6FF">"Web 开发"</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#C4A6FF">"Desktop 开发"</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#C4A6FF">"App 开发"</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#C4A6FF">"小程序开发"</tspan><tspan fill="#89DDFF">],</tspan></text>
+  <text x="30" y="253.04" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#89DDFF">  design:     [</tspan><tspan fill="#C4A6FF">"UIUX 热爱者 (学习中)"</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#C4A6FF">"使用一些 DESIGN.md"</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#C4A6FF">"套用一些组件"</tspan><tspan fill="#89DDFF">],</tspan></text>
+  <text x="30" y="281.04" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#89DDFF">  ops:        [</tspan><tspan fill="#C4A6FF">"CI/CD 一些流程"</tspan><tspan fill="#89DDFF">, </tspan><tspan fill="#C4A6FF">"研究一些服务器"</tspan><tspan fill="#89DDFF">]</tspan></text>
+  <text x="30" y="309.04" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="14" xml:space="preserve"><tspan fill="#89DDFF">};</tspan></text>
+</svg>

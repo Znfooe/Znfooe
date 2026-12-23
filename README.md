@@ -22,4 +22,9 @@
   <a href="https://github.com/Znfooe"><img src="https://api.visitorbadge.io/api/visitors?path=https://github.com/Znfooe&label=Profile%20Views&labelColor=0B0D24&countColor=9B6CF6&style=for-the-badge" alt="Profile Views" /></a>
 </p>
 
+<!-- 关于我：终端风格代码卡片 -->
+<p><img src="assets/divider-about.svg" alt="ABOUT ME" /></p>
+
+<img src="assets/code-card.svg" width="660" alt="const znfooe = { ... }" />
+
 </div>
