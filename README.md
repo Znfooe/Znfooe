@@ -19,7 +19,7 @@
 <p>
   <a href="https://github.com/Znfooe?tab=repositories"><img src="https://img.shields.io/github/stars/Znfooe?affiliations=OWNER&style=for-the-badge&label=Total%20Stars&labelColor=0B0D24&color=5B8CFF&logo=star" alt="Total Stars" /></a>
   <a href="https://github.com/Znfooe?tab=followers"><img src="https://img.shields.io/github/followers/Znfooe?style=for-the-badge&label=Followers&labelColor=0B0D24&color=9B6CF6&logo=github" alt="Followers" /></a>
-  <a href="https://github.com/Znfooe"><img src="https://komarev.com/tpw/?username=Znfooe&style=for-the-badge&label=Profile%20Views&labelColor=0B0D24&color=blueviolet" alt="Profile Views" /></a>
+  <a href="https://github.com/Znfooe"><img src="https://api.visitorbadge.io/api/visitors?path=https://github.com/Znfooe&label=Profile%20Views&labelColor=0B0D24&countColor=9B6CF6&style=for-the-badge" alt="Profile Views" /></a>
 </p>
 
 </div>
