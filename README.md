@@ -24,11 +24,15 @@
 </p>
 
 <!-- 关于我：终端风格代码卡片 -->
+<p><img src="assets/divider-line.svg" alt="" /></p>
+
 <p><img src="assets/divider-about.svg" alt="ABOUT ME" /></p>
 
 <img src="assets/code-card.svg" width="660" alt="const znfooe = { ... }" />
 
 <!-- 博客友链 -->
+<p><img src="assets/divider-line.svg" alt="" /></p>
+
 <p><img src="assets/divider-blog.svg" alt="MY BLOG" /></p>
 
 <p>
@@ -40,6 +44,8 @@
 </p>
 
 <!-- 我的网站：中大纺织供应链 -->
+<p><img src="assets/divider-line.svg" alt="" /></p>
+
 <p><img src="assets/divider-site.svg" alt="MY WEBSITE" /></p>
 
 <p>

@@ -162,10 +162,29 @@ def divider(title, filename):
     (OUT / filename).write_text(svg, encoding="utf-8")
 
 
+def line(filename, width=720, height=18):
+    """A thin blue-to-purple rule used to separate sections."""
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="{width}" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="{BLUE}" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="{BLUE}"/>
+      <stop offset="0.8" stop-color="{PURPLE}"/>
+      <stop offset="1" stop-color="{PURPLE}" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="{height/2 - 0.75}" width="{width}" height="1.5" fill="url(#l)"/>
+  <path d="M{width/2} {height/2 - 5} L{width/2 + 5} {height/2} L{width/2} {height/2 + 5} L{width/2 - 5} {height/2} Z" fill="{NAVY}" stroke="{PURPLE}" stroke-width="1.2"/>
+</svg>
+"""
+    (OUT / filename).write_text(svg, encoding="utf-8")
+
+
 if __name__ == "__main__":
     svg, w, h = render()
     (OUT / "code-card.svg").write_text(svg, encoding="utf-8")
     divider("ABOUT ME", "divider-about.svg")
+    line("divider-line.svg")
     divider("MY WEBSITE", "divider-site.svg")
     divider("MY BLOG", "divider-blog.svg")
     print(f"code-card.svg width={w} height={h}")
