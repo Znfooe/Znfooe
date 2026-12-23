@@ -2,7 +2,7 @@
 
 <!-- 打字机：AI 圈热梗，逐字打出、删掉、再换下一句 -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=%5B%27%E5%A4%A7%E8%82%A5%E9%B1%BC%E7%88%B1%E5%90%83%E5%A4%A7%E7%B1%B3%E9%A5%AD%27%2C+%27%E4%BD%A0%E6%98%AF%E4%B8%80%E4%B8%AA%E8%B5%84%E6%B7%B1%E7%9A%84%E5%A4%A7%E6%A8%A1%E5%9E%8B%EF%BC%8C%E8%AF%B7%E8%AE%A4%E7%9C%9F%E6%80%9D%E8%80%83%27%2C+%27Agent+%E8%B7%91%E4%BA%86%E4%B8%89%E5%B0%8F%E6%97%B6%EF%BC%8C%E6%94%B9%E4%BA%86%E4%B8%80%E8%A1%8C%E4%BB%A3%E7%A0%81%27%2C+%27%E8%BF%99%E4%B8%8D%E6%98%AF+Bug%EF%BC%8C%E6%98%AF%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%88%9B%E6%84%8F%27%2C+%279.11+%E6%AF%94+9.9+%E5%A4%A7%EF%BC%8C%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AF%B4%E7%9A%84%27%2C+%27%E4%B8%80%E5%8F%A5%E6%8F%90%E7%A4%BA%E8%AF%8D%EF%BC%8C%E5%8D%8A%E5%A4%A9+Debug%27%2C+%27AI+%E5%91%B3%E5%A4%AA%E9%87%8D%E4%BA%86%EF%BC%8C%E9%87%8D%E5%86%99%27%5D&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=44&amp;color=7C5CFF&amp;size=22" alt="AI 圈热梗" />
+  <img src="assets/typing.svg" alt="AI 圈热梗" />
 </p>
 
 <div align="center">
