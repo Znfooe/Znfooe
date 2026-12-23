@@ -140,23 +140,24 @@ def render():
     return "\n".join(parts) + "\n", width, height
 
 
-def divider(title, filename):
-    """A section title as a black pill with a gradient outline.
+def divider(title, filename, width=760):
+    """A section title: gradient text above an ornamental rule.
 
-    A pill is used because the README can be shown on a white page (light mode),
-    where plain light-coloured text would disappear.
+    The ornament is assets/ornament.png (AI-generated, transparent background).
     """
-    size, spacing, pad = 13, 3, 26
-    text_w = round(sum((1.0 if ord(c) > 0x2E80 else 0.68) * size + spacing for c in title) - spacing)
-    width, height = text_w + pad * 2, 36
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{title}">
+    import base64
+
+    size, spacing = 15, 4
+    text_h, orn_h = 28, 25
+    png = base64.b64encode((OUT / "ornament.png").read_bytes()).decode()
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{width}" height="{text_h + orn_h}" viewBox="0 0 {width} {text_h + orn_h}" role="img" aria-label="{title}">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="{width}" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="{BLUE}"/><stop offset="1" stop-color="{PURPLE}"/>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4F6BFF"/><stop offset="1" stop-color="#8B45E8"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="{width-2}" height="{height-2}" rx="{(height-2)/2}" fill="{NAVY}" stroke="url(#g)" stroke-width="1.5"/>
-  <text x="{width/2}" y="{height/2 + size*0.36}" text-anchor="middle" font-family="{FONT}" font-size="{size}" font-weight="700" letter-spacing="{spacing}" fill="{PLAIN}">{esc(title)}</text>
+  <text x="{width/2}" y="{text_h - 7}" text-anchor="middle" font-family="{FONT}" font-size="{size}" font-weight="700" letter-spacing="{spacing}" fill="url(#t)">{esc(title)}</text>
+  <image x="0" y="{text_h}" width="{width}" height="{orn_h}" xlink:href="data:image/png;base64,{png}"/>
 </svg>
 """
     (OUT / filename).write_text(svg, encoding="utf-8")
@@ -184,7 +185,6 @@ if __name__ == "__main__":
     svg, w, h = render()
     (OUT / "code-card.svg").write_text(svg, encoding="utf-8")
     divider("ABOUT ME", "divider-about.svg")
-    line("divider-line.svg")
     divider("MY WEBSITE", "divider-site.svg")
     divider("MY BLOG", "divider-blog.svg")
     print(f"code-card.svg width={w} height={h}")
