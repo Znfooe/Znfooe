@@ -23,6 +23,7 @@ MAIL_TEXT = "#C4A6FF"
 BILIBILI_TEXT = "#FF85AD"
 LINUXDO_TEXT = "#FFC53D"
 AFDIAN_TEXT = "#B98AFF"
+IDCFLARE_TEXT = "#FF9E9E"
 WHITE = "#FFFFFF"
 FONT = "Segoe UI, Arial, sans-serif"
 OUT = Path(__file__).resolve().parent
@@ -91,6 +92,15 @@ def icon(name, cx, cy, r=12, icon_size=14):
             f'stroke="{BLUE}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'
             f'<path d="M3 10l9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>'
             f'<path d="M9 22V12h6v10"/></g>'
+        )
+    if name == "idcflare":
+        # IDC Flare mark: a red disc with a white "IF" (the site itself blocks
+        # direct downloads, so it is redrawn in its brand red).
+        return (
+            f'<circle cx="{cx}" cy="{cy}" r="{r + 0.5}" fill="#B31212"/>'
+            f'<text x="{cx - 0.5}" y="{cy + 5.2}" text-anchor="middle" font-family="{FONT}" '
+            f'font-size="14" font-weight="900" letter-spacing="-0.6" fill="{WHITE}">IF</text>'
+            f'<circle cx="{cx + 7.2}" cy="{cy + 4.6}" r="1.5" fill="{WHITE}"/>'
         )
     if name == "linuxdo":
         # Official mark: black / white / yellow disc, drawn on its own.
@@ -202,6 +212,7 @@ if __name__ == "__main__":
         ("btn-bilibili.svg", pill("btn-bilibili.svg", "bilibili", "哔哩哔哩 BILIBILI", text_color=BILIBILI_TEXT)),
         ("btn-linuxdo.svg", pill("btn-linuxdo.svg", "linuxdo", "LINUX DO", text_color=LINUXDO_TEXT)),
         ("btn-afdian.svg", pill("btn-afdian.svg", "afdian", "爱发电 AFDIAN", text_color=AFDIAN_TEXT)),
+        ("btn-idcflare.svg", pill("btn-idcflare.svg", "idcflare", "IDC FLARE", text_color=IDCFLARE_TEXT)),
     ]
     # Blog icon (96x96 avatar): the drawing fills x 4-90, y 5-91.
     made.append(("btn-blog.svg", image_pill(
