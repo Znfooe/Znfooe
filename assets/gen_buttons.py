@@ -3,8 +3,12 @@
 Run:  python assets/gen_buttons.py
 The URL of each button lives in README.md, not here,
 so this script only controls the look and the text of the buttons.
+
+Brand shapes come from simple-icons (assets/brand_paths.json, CC0).
+The LINUX DO logo is its own three-colour disc, so it is drawn directly.
 """
 
+import json
 from pathlib import Path
 
 NAVY = "#0B0D24"        # button background (deep night sky)
@@ -14,6 +18,7 @@ TEXT = "#EDE9FF"        # label text
 WHITE = "#FFFFFF"
 FONT = "Segoe UI, Arial, sans-serif"
 OUT = Path(__file__).resolve().parent
+BRAND = json.loads((OUT / "brand_paths.json").read_text(encoding="utf-8"))
 
 
 def text_width(text, size):
@@ -48,38 +53,49 @@ def stars(width, height, count=9):
     return "\n  ".join(parts)
 
 
-def icon(name, cx, cy, r=12):
-    """White disc with a simple navy glyph, drawn around (cx, cy)."""
-    disc = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{WHITE}"/>'
-    body = {
-        "home": (
-            f'<path d="M{cx-7} {cy-1} L{cx} {cy-8} L{cx+7} {cy-1} V{cy+7} H{cx-7} Z" fill="{BLUE}"/>'
-        ),
-        "mail": (
-            f'<rect x="{cx-7}" y="{cy-4.5}" width="14" height="9" rx="1.5" fill="{PURPLE}"/>'
-            f'<path d="M{cx-6.5} {cy-3.5} L{cx} {cy+1} L{cx+6.5} {cy-3.5}" '
-            f'stroke="{WHITE}" stroke-width="1.3" fill="none"/>'
-        ),
-        "tv": (
-            f'<rect x="{cx-7.5}" y="{cy-3.5}" width="15" height="10" rx="2.5" fill="{BLUE}"/>'
-            f'<path d="M{cx-4} {cy-3} L{cx-6.5} {cy-7} M{cx+4} {cy-3} L{cx+6.5} {cy-7}" '
-            f'stroke="{BLUE}" stroke-width="1.6" stroke-linecap="round"/>'
-            f'<rect x="{cx-3.8}" y="{cy-0.2}" width="2" height="3.4" rx="1" fill="{WHITE}"/>'
-            f'<rect x="{cx+1.8}" y="{cy-0.2}" width="2" height="3.4" rx="1" fill="{WHITE}"/>'
-        ),
-        "chat": (
-            f'<path d="M{cx-7} {cy-6} H{cx+7} Q{cx+8.5} {cy-6} {cx+8.5} {cy-4.5} V{cy+2.5} '
-            f'Q{cx+8.5} {cy+4} {cx+7} {cy+4} H{cx-2} L{cx-5.5} {cy+7.5} V{cy+4} H{cx-7} '
-            f'Q{cx-8.5} {cy+4} {cx-8.5} {cy+2.5} V{cy-4.5} Q{cx-8.5} {cy-6} {cx-7} {cy-6} Z" fill="{PURPLE}"/>'
-        ),
-        "heart": (
-            f'<path d="M{cx} {cy+6.5} C{cx-8.5} {cy+0.5} {cx-7} {cy-6.5} {cx-2.5} {cy-6.5} '
-            f'C{cx-1} {cy-6.5} {cx-0.4} {cy-5.5} {cx} {cy-4.5} '
-            f'C{cx+0.4} {cy-5.5} {cx+1} {cy-6.5} {cx+2.5} {cy-6.5} '
-            f'C{cx+7} {cy-6.5} {cx+8.5} {cy+0.5} {cx} {cy+6.5} Z" fill="{PURPLE}"/>'
-        ),
-    }[name]
-    return disc + body
+def brand(name, cx, cy, disc_r, icon_size, color):
+    """White disc carrying a brand glyph in its brand colour."""
+    d = BRAND[name]["d"]
+    x = cx - icon_size / 2
+    y = cy - icon_size / 2
+    return (
+        f'<circle cx="{cx}" cy="{cy}" r="{disc_r}" fill="{WHITE}"/>'
+        f'<g transform="translate({x:.2f} {y:.2f}) scale({icon_size / 24:.4f})">'
+        f'<path d="{d}" fill="{color}"/></g>'
+    )
+
+
+def icon(name, cx, cy, r=12, icon_size=14):
+    if name == "bilibili":
+        return brand("bilibili", cx, cy, r, icon_size, "#00A1D6")
+    if name == "afdian":
+        return brand("afdian", cx, cy, r, icon_size, "#946CE6")
+    if name == "gmail":
+        return brand("gmail", cx, cy, r, icon_size, "#EA4335")
+    if name == "github":
+        return brand("github", cx, cy, r, icon_size, "#181717")
+    if name == "home":
+        s = icon_size * 0.9
+        x, y = cx - s / 2, cy - s / 2
+        return (
+            f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{WHITE}"/>'
+            f'<g transform="translate({x:.2f} {y:.2f}) scale({s / 24:.4f})" fill="none" '
+            f'stroke="{BLUE}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'
+            f'<path d="M3 10l9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>'
+            f'<path d="M9 22V12h6v10"/></g>'
+        )
+    if name == "linuxdo":
+        # Official mark: black / white / yellow disc, drawn on its own.
+        s = 2 * r + 1
+        x, y = cx - s / 2, cy - s / 2
+        return (
+            f'<g transform="translate({x:.2f} {y:.2f}) scale({s / 100:.4f})">'
+            f'<circle cx="50" cy="50" r="45" fill="#EFEFEF"/>'
+            f'<path d="M50,92.3c16.64,0,31.03-9.61,37.94-23.57H12.06c6.91,13.97,21.3,23.57,37.94,23.57Z" fill="#FEB005"/>'
+            f'<path d="M50,7.7c-16.64,0-31.03,9.61-37.94,23.57h75.88c-6.91-13.97-21.3-23.57-37.94-23.57Z" fill="#1E1E20"/>'
+            f'</g>'
+        )
+    raise ValueError(name)
 
 
 def header(width, height, label):
@@ -124,7 +140,7 @@ def bar(filename, icon_name, label, message, height=38):
     svg = f"""{header(width, height, f"{label} {message}")}
   <rect x="1" y="1" width="{width-2}" height="{height-2}" rx="4" fill="{NAVY}" stroke="url(#g)" stroke-width="1.5"/>
   {stars(width, height)}
-  {icon(icon_name, icon_cx, cy, r=10)}
+  {icon(icon_name, icon_cx, cy, r=10, icon_size=12)}
   <text x="{label_x}" y="{cy + size*0.36}" font-family="{FONT}" font-size="{size}" font-weight="700" fill="{TEXT}" textLength="{label_w}" lengthAdjust="spacingAndGlyphs">{label}</text>
   <line x1="{mid_x}" y1="7" x2="{mid_x}" y2="{height-7}" stroke="url(#g)" stroke-width="1.5" stroke-opacity="0.7"/>
   <text x="{message_x}" y="{cy + size*0.36}" font-family="{FONT}" font-size="{size}" font-weight="700" fill="{TEXT}" textLength="{message_w}" lengthAdjust="spacingAndGlyphs">{message}</text>
@@ -137,10 +153,10 @@ def bar(filename, icon_name, label, message, height=38):
 if __name__ == "__main__":
     made = [
         ("btn-home.svg", bar("btn-home.svg", "home", "HOME", "GITHUB.COM/ZNFOOE")),
-        ("btn-mail.svg", bar("btn-mail.svg", "mail", "MAIL", "ZNFOOE@GMAIL.COM")),
-        ("btn-bilibili.svg", pill("btn-bilibili.svg", "tv", "哔哩哔哩 BILIBILI")),
-        ("btn-linuxdo.svg", pill("btn-linuxdo.svg", "chat", "LINUX DO")),
-        ("btn-afdian.svg", pill("btn-afdian.svg", "heart", "爱发电 AFDIAN")),
+        ("btn-mail.svg", bar("btn-mail.svg", "gmail", "MAIL", "ZNFOOE@GMAIL.COM")),
+        ("btn-bilibili.svg", pill("btn-bilibili.svg", "bilibili", "哔哩哔哩 BILIBILI")),
+        ("btn-linuxdo.svg", pill("btn-linuxdo.svg", "linuxdo", "LINUX DO")),
+        ("btn-afdian.svg", pill("btn-afdian.svg", "afdian", "爱发电 AFDIAN")),
     ]
     for name, width in made:
         print(f"{name:18s} width={width}")
