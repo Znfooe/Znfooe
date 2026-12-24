@@ -8,5 +8,6 @@
         </g>
         
   </svg>
+  <rect x="0.75" y="0.75" width="90.5" height="34.5" rx="8" fill="none" stroke="#000000" stroke-width="1.5"/>
   <text x="46" y="22.7" font-family="'Segoe UI', 'Microsoft YaHei', Arial, sans-serif" font-size="13" font-weight="700" fill="#00D8FF" textLength="34" lengthAdjust="spacingAndGlyphs">React</text>
 </svg>

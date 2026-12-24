@@ -16,7 +16,7 @@ OUT = Path(__file__).resolve().parent
 SRC = OUT / "skills" / "src"
 TILE = "#242938"   # used to darken icon parts that are white on a dark background
 PAPER = "#FFFFFF"  # left square
-INK = "#000000"    # right strip
+INK = "#000000"    # right strip and the outline around the whole badge
 ICON = 26          # icon size inside the square
 FONT = "'Segoe UI', 'Microsoft YaHei', Arial, sans-serif"
 H = 36
@@ -102,6 +102,7 @@ def badge(out, label, src, colour, white_to):
   <path d="M{r} 0H{H}V{H}H{r}A{r} {r} 0 0 1 0 {H - r}V{r}A{r} {r} 0 0 1 {r} 0Z" fill="{PAPER}"/>
   <path d="M{H} 0H{width - r}A{r} {r} 0 0 1 {width} {r}V{H - r}A{r} {r} 0 0 1 {width - r} {H}H{H}Z" fill="{INK}"/>
   {icon(src, out, white_to)}
+  <rect x="0.75" y="0.75" width="{width - 1.5}" height="{H - 1.5}" rx="{r}" fill="none" stroke="{INK}" stroke-width="1.5"/>
   <text x="{H + pad_l}" y="{H / 2 + size * 0.36:.1f}" font-family="{FONT}" font-size="{size}" font-weight="700" fill="{colour}" textLength="{tw}" lengthAdjust="spacingAndGlyphs">{label}</text>
 </svg>
 """
