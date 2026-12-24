@@ -59,19 +59,22 @@
   <a href="https://stsc.znfooe.top/zh/about/"><img src="assets/frame-stsc-about.svg" width="760" alt="关于 Sinoda 纺织供应链" /></a>
 </p>
 
-<!-- 技能图标 -->
+<!-- 技能图标：第一行语言，第二行工具 -->
 <p><img src="assets/divider-skills.svg" alt="SKILLS" /></p>
+
+<p>
+  <img src="assets/skills/java.svg?v=4" alt="java" />
+  <img src="assets/skills/python.svg?v=4" alt="python" />
+  <img src="assets/skills/rust.svg?v=4" alt="rust" />
+</p>
 
 <p>
   <img src="assets/skills/npm.svg?v=4" alt="npm" />
   <img src="assets/skills/vscode.svg?v=4" alt="vscode" />
   <img src="assets/skills/vue.svg?v=4" alt="vue" />
   <img src="assets/skills/react.svg?v=4" alt="react" />
-  <img src="assets/skills/rust.svg?v=4" alt="rust" />
   <img src="assets/skills/cloudflare.svg?v=4" alt="cloudflare" />
   <img src="assets/skills/codex.svg?v=4" alt="codex" />
-  <img src="assets/skills/java.svg?v=4" alt="java" />
-  <img src="assets/skills/python.svg?v=4" alt="python" />
   <img src="assets/skills/adobe.svg?v=4" alt="adobe" />
   <img src="assets/skills/postgres.svg?v=4" alt="postgres" />
   <img src="assets/skills/comfyui.svg?v=4" alt="comfyui" />
