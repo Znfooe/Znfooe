@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="84" height="36" viewBox="0 0 84 36" role="img" aria-label="npm">
-  <path d="M8 0H36V36H8A8 8 0 0 1 0 28V8A8 8 0 0 1 8 0Z" fill="#FFFFFF"/>
-  <path d="M36 0H76A8 8 0 0 1 84 8V28A8 8 0 0 1 76 36H36Z" fill="#000000"/>
-  <svg x="5.0" y="5.0" width="26" height="26" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+<svg xmlns="http://www.w3.org/2000/svg" width="107" height="48" viewBox="0 0 107 48" role="img" aria-label="npm">
+  <path d="M10 0H48V48H10A10 10 0 0 1 0 38V10A10 10 0 0 1 10 0Z" fill="#FFFFFF"/>
+  <path d="M48 0H97A10 10 0 0 1 107 10V38A10 10 0 0 1 97 48H48Z" fill="#000000"/>
+  <svg x="7.0" y="7.0" width="34" height="34" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
     
         <g transform="translate(0, 0)">
           <svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -27,6 +27,6 @@
         </g>
         
   </svg>
-  <rect x="0.75" y="0.75" width="82.5" height="34.5" rx="8" fill="none" stroke="#000000" stroke-width="1.5"/>
-  <text x="46" y="22.7" font-family="'Segoe UI', 'Microsoft YaHei', Arial, sans-serif" font-size="13" font-weight="700" fill="#CB3837" textLength="26" lengthAdjust="spacingAndGlyphs">npm</text>
+  <rect x="0.75" y="0.75" width="105.5" height="46.5" rx="10" fill="none" stroke="#000000" stroke-width="1.5"/>
+  <text x="60" y="29.8" font-family="'Segoe UI', 'Microsoft YaHei', Arial, sans-serif" font-size="16" font-weight="700" fill="#CB3837" textLength="33" lengthAdjust="spacingAndGlyphs">npm</text>
 </svg>

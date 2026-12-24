@@ -17,9 +17,9 @@ SRC = OUT / "skills" / "src"
 TILE = "#242938"   # used to darken icon parts that are white on a dark background
 PAPER = "#FFFFFF"  # left square
 INK = "#000000"    # right strip and the outline around the whole badge
-ICON = 26          # icon size inside the square
+ICON = 34          # icon size inside the square
 FONT = "'Segoe UI', 'Microsoft YaHei', Arial, sans-serif"
-H = 36
+H = 48
 
 # (output name, label, source file or None, name colour, colour for white parts of the icon)
 # The last item is None when the white parts should stay white.
@@ -47,13 +47,13 @@ def text_width(text, size):
     total = 0.0
     for ch in text:
         if ch in upper or ch.isdigit():
-            total += 0.66
+            total += 0.7
         elif ch in wide:
             total += 0.9
         elif ch in narrow:
             total += 0.3
         else:
-            total += 0.55
+            total += 0.58
     return total * size
 
 
@@ -93,11 +93,11 @@ def icon(src, name, white_to):
 
 
 def badge(out, label, src, colour, white_to):
-    size = 13
+    size = 16
     tw = round(text_width(label, size))
-    pad_l, pad_r = 10, 12
+    pad_l, pad_r = 12, 14
     width = H + pad_l + tw + pad_r
-    r = 8
+    r = 10
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{H}" viewBox="0 0 {width} {H}" role="img" aria-label="{label}">
   <path d="M{r} 0H{H}V{H}H{r}A{r} {r} 0 0 1 0 {H - r}V{r}A{r} {r} 0 0 1 {r} 0Z" fill="{PAPER}"/>
   <path d="M{H} 0H{width - r}A{r} {r} 0 0 1 {width} {r}V{H - r}A{r} {r} 0 0 1 {width - r} {H}H{H}Z" fill="{INK}"/>

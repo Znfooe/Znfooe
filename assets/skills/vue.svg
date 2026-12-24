@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="81" height="36" viewBox="0 0 81 36" role="img" aria-label="Vue">
-  <path d="M8 0H36V36H8A8 8 0 0 1 0 28V8A8 8 0 0 1 8 0Z" fill="#FFFFFF"/>
-  <path d="M36 0H73A8 8 0 0 1 81 8V28A8 8 0 0 1 73 36H36Z" fill="#000000"/>
-  <svg x="5.0" y="5.0" width="26" height="26" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="48" viewBox="0 0 104 48" role="img" aria-label="Vue">
+  <path d="M10 0H48V48H10A10 10 0 0 1 0 38V10A10 10 0 0 1 10 0Z" fill="#FFFFFF"/>
+  <path d="M48 0H94A10 10 0 0 1 104 10V38A10 10 0 0 1 94 48H48Z" fill="#000000"/>
+  <svg x="7.0" y="7.0" width="34" height="34" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1">
     
         <g transform="translate(0, 0)">
           <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256"><path fill="#41B883" d="M182 50H218L128 205.25L38 50H73.55H106.85L128 86L148.7 50H182Z"/><path fill="#41B883" d="M38 50L128 205.25L218 50H182L128 143.15L73.55 50H38Z"/><path fill="#35495E" d="M73.55 50L128 143.6L182 50H148.7L128 86L106.85 50H73.55Z"/></svg>
         </g>
         
   </svg>
-  <rect x="0.75" y="0.75" width="79.5" height="34.5" rx="8" fill="none" stroke="#000000" stroke-width="1.5"/>
-  <text x="46" y="22.7" font-family="'Segoe UI', 'Microsoft YaHei', Arial, sans-serif" font-size="13" font-weight="700" fill="#41B883" textLength="23" lengthAdjust="spacingAndGlyphs">Vue</text>
+  <rect x="0.75" y="0.75" width="102.5" height="46.5" rx="10" fill="none" stroke="#000000" stroke-width="1.5"/>
+  <text x="60" y="29.8" font-family="'Segoe UI', 'Microsoft YaHei', Arial, sans-serif" font-size="16" font-weight="700" fill="#41B883" textLength="30" lengthAdjust="spacingAndGlyphs">Vue</text>
 </svg>
