@@ -6,7 +6,8 @@ a black strip with the name on the right, the name written in the brand colour. 
   - skillicons.dev files for most tools (downloaded once, so nothing is
     fetched when the page is viewed);
   - comfy.svg, the ComfyUI mark from comfy.org;
-  - openai.svg, the OpenAI mark, used for Codex.
+  - openai.svg, the OpenAI mark, used for Codex;
+  - adobe-mark.svg, Adobe's own logo.
 """
 
 import re
@@ -33,7 +34,7 @@ SKILLS = [
     ("codex", "Codex", None, "#FFFFFF", None),
     ("java", "Java", "java.svg", "#F58219", "#5382A1"),
     ("python", "Python", "python.svg", "#3776AB", None),
-    ("adobe", "Adobe", "photoshop.svg", "#31A8FF", None),
+    ("adobe", "Adobe", None, "#EB1000", None),
     ("postgres", "PostgreSQL", "postgres.svg", "#336791", None),
     ("comfyui", "ComfyUI", None, "#C3D600", None),
     ("blender", "Blender", "blender.svg", "#EA7600", None),
@@ -84,6 +85,9 @@ def icon(src, name, white_to):
     if name == "codex":
         # OpenAI mark (24x24), shrunk a little so it sits like the other icons
         return nested("openai.svg", box="-3 -3 30 30")
+    if name == "adobe":
+        # Adobe's own "A" mark (the red triangle), from the LobeHub icon set
+        return nested("adobe-mark.svg", box="-0.5 -0.5 25 25").replace("#111111", "#EB1000")
     if name == "comfyui":
         # ComfyUI mark: keep only the shape, drop its own square, use a deeper lime
         t = nested("comfy.svg", box="-7 -7 62 62")
