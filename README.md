@@ -63,19 +63,19 @@
 <p><img src="assets/divider-skills.svg" alt="SKILLS" /></p>
 
 <p>
-  <img src="assets/skills/npm.svg" alt="npm" />
-  <img src="assets/skills/vscode.svg" alt="vscode" />
-  <img src="assets/skills/vue.svg" alt="vue" />
-  <img src="assets/skills/react.svg" alt="react" />
-  <img src="assets/skills/rust.svg" alt="rust" />
-  <img src="assets/skills/cloudflare.svg" alt="cloudflare" />
-  <img src="assets/skills/codex.svg" alt="codex" />
-  <img src="assets/skills/java.svg" alt="java" />
-  <img src="assets/skills/python.svg" alt="python" />
-  <img src="assets/skills/adobe.svg" alt="adobe" />
-  <img src="assets/skills/postgres.svg" alt="postgres" />
-  <img src="assets/skills/comfyui.svg" alt="comfyui" />
-  <img src="assets/skills/blender.svg" alt="blender" />
+  <img src="assets/skills/npm.svg?v=4" alt="npm" />
+  <img src="assets/skills/vscode.svg?v=4" alt="vscode" />
+  <img src="assets/skills/vue.svg?v=4" alt="vue" />
+  <img src="assets/skills/react.svg?v=4" alt="react" />
+  <img src="assets/skills/rust.svg?v=4" alt="rust" />
+  <img src="assets/skills/cloudflare.svg?v=4" alt="cloudflare" />
+  <img src="assets/skills/codex.svg?v=4" alt="codex" />
+  <img src="assets/skills/java.svg?v=4" alt="java" />
+  <img src="assets/skills/python.svg?v=4" alt="python" />
+  <img src="assets/skills/adobe.svg?v=4" alt="adobe" />
+  <img src="assets/skills/postgres.svg?v=4" alt="postgres" />
+  <img src="assets/skills/comfyui.svg?v=4" alt="comfyui" />
+  <img src="assets/skills/blender.svg?v=4" alt="blender" />
 </p>
 
 </div>
