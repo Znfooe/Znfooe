@@ -59,4 +59,23 @@
   <a href="https://stsc.znfooe.top/zh/about/"><img src="assets/frame-stsc-about.svg" width="760" alt="关于 Sinoda 纺织供应链" /></a>
 </p>
 
+<!-- 技能图标 -->
+<p><img src="assets/divider-skills.svg" alt="SKILLS" /></p>
+
+<p>
+  <img src="assets/skills/npm.svg" alt="npm" />
+  <img src="assets/skills/vscode.svg" alt="vscode" />
+  <img src="assets/skills/vue.svg" alt="vue" />
+  <img src="assets/skills/react.svg" alt="react" />
+  <img src="assets/skills/rust.svg" alt="rust" />
+  <img src="assets/skills/cloudflare.svg" alt="cloudflare" />
+  <img src="assets/skills/codex.svg" alt="codex" />
+  <img src="assets/skills/java.svg" alt="java" />
+  <img src="assets/skills/python.svg" alt="python" />
+  <img src="assets/skills/adobe.svg" alt="adobe" />
+  <img src="assets/skills/postgres.svg" alt="postgres" />
+  <img src="assets/skills/comfyui.svg" alt="comfyui" />
+  <img src="assets/skills/blender.svg" alt="blender" />
+</p>
+
 </div>

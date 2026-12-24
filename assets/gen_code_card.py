@@ -187,4 +187,5 @@ if __name__ == "__main__":
     divider("ABOUT ME", "divider-about.svg")
     divider("MY WEBSITE", "divider-site.svg")
     divider("MY BLOG", "divider-blog.svg")
+    divider("SKILLS", "divider-skills.svg")
     print(f"code-card.svg width={w} height={h}")
