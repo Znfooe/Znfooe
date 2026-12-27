@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="44" viewBox="0 0 158 44" role="img" aria-label="KAIRO">
+  <rect x="1" y="1" width="156" height="42" rx="21" fill="#0B0D24" stroke="#518DF5" stroke-width="1.5"/>
+  <circle cx="25" cy="22" r="14" fill="#FFFFFF"/>
+  <path d="M0 4h15l14 18 5-6L25 4h12l3 4 3-4h15L29 41zM43 40l17-22h-9L34 40z" transform="translate(14.5 14.25) scale(.35)" fill="#0B0D24"/>
+  <text x="79" y="27.7" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="900" font-style="italic" letter-spacing=".6" fill="white">KAIRO</text>
+  <g color="#FF643A"><svg x="122" y="11" width="22" height="22" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></g>
+</svg>

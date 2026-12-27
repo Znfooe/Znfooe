@@ -44,6 +44,25 @@
   <a href="https://blog.znfooe.top/"><img src="assets/frame-blog-home.svg" width="760" alt="Shirone × Znfooe 博客首页" /></a>
 </p>
 
+<!-- KAIRO：ASTRA 星轨档案 -->
+<p><img src="assets/kairo/divider-kairo.svg" alt="FLIGHT ARCHIVE" /></p>
+
+<p>
+  <a href="https://astra-flight-archive.vercel.app/"><img src="assets/kairo/btn-kairo.svg" alt="打开 KAIRO 互动飞行档案" /></a>
+</p>
+
+<p>
+  <a href="https://astra-flight-archive.vercel.app/?shot=2"><img src="assets/kairo/02-retina.svg" width="45%" alt="KAIRO · Retina：虹膜特写" /></a>&nbsp;&nbsp;&nbsp;<a href="https://astra-flight-archive.vercel.app/?shot=4"><img src="assets/kairo/04-outlaw.svg" width="45%" alt="KAIRO · Outlaw：红色通缉海报" /></a>
+</p>
+
+<p>
+  <a href="https://astra-flight-archive.vercel.app/?shot=8"><img src="assets/kairo/08-nexus.svg" width="45%" alt="KAIRO · Nexus：天穹之城" /></a>&nbsp;&nbsp;&nbsp;<a href="https://astra-flight-archive.vercel.app/?shot=18"><img src="assets/kairo/18-prism.svg" width="45%" alt="KAIRO · Prism：晶格记忆" /></a>
+</p>
+
+<p>
+  <a href="https://astra-flight-archive.vercel.app/?shot=22"><img src="assets/kairo/22-orbit.svg" width="45%" alt="KAIRO · Orbit：超行星轨道" /></a>&nbsp;&nbsp;&nbsp;<a href="https://astra-flight-archive.vercel.app/?shot=24"><img src="assets/kairo/24-horizon.svg" width="45%" alt="KAIRO · Horizon：黑洞与事件视界" /></a>
+</p>
+
 <!-- STRATA：WebGL 交互之旅 -->
 <p><img src="assets/strata/divider-strata.svg" alt="WEBGL JOURNEY" /></p>
 
