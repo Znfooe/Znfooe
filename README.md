@@ -52,15 +52,15 @@
 </p>
 
 <p>
-  <a href="https://astra-flight-archive.vercel.app/?shot=2"><img src="assets/kairo/02-retina.svg" width="45%" alt="KAIRO · Retina：虹膜特写" /></a>&nbsp;&nbsp;&nbsp;<a href="https://astra-flight-archive.vercel.app/?shot=4"><img src="assets/kairo/04-outlaw.svg" width="45%" alt="KAIRO · Outlaw：红色通缉海报" /></a>
+  <a href="https://astra-flight-archive.vercel.app/"><img src="assets/kairo/02-retina.svg" width="45%" alt="KAIRO · Retina：虹膜特写" /></a>&nbsp;&nbsp;&nbsp;<a href="https://astra-flight-archive.vercel.app/"><img src="assets/kairo/04-outlaw.svg" width="45%" alt="KAIRO · Outlaw：红色通缉海报" /></a>
 </p>
 
 <p>
-  <a href="https://astra-flight-archive.vercel.app/?shot=8"><img src="assets/kairo/08-nexus.svg" width="45%" alt="KAIRO · Nexus：天穹之城" /></a>&nbsp;&nbsp;&nbsp;<a href="https://astra-flight-archive.vercel.app/?shot=18"><img src="assets/kairo/18-prism.svg" width="45%" alt="KAIRO · Prism：晶格记忆" /></a>
+  <a href="https://astra-flight-archive.vercel.app/"><img src="assets/kairo/08-nexus.svg" width="45%" alt="KAIRO · Nexus：天穹之城" /></a>&nbsp;&nbsp;&nbsp;<a href="https://astra-flight-archive.vercel.app/"><img src="assets/kairo/18-prism.svg" width="45%" alt="KAIRO · Prism：晶格记忆" /></a>
 </p>
 
 <p>
-  <a href="https://astra-flight-archive.vercel.app/?shot=22"><img src="assets/kairo/22-orbit.svg" width="45%" alt="KAIRO · Orbit：超行星轨道" /></a>&nbsp;&nbsp;&nbsp;<a href="https://astra-flight-archive.vercel.app/?shot=24"><img src="assets/kairo/24-horizon.svg" width="45%" alt="KAIRO · Horizon：黑洞与事件视界" /></a>
+  <a href="https://astra-flight-archive.vercel.app/"><img src="assets/kairo/22-orbit.svg" width="45%" alt="KAIRO · Orbit：超行星轨道" /></a>&nbsp;&nbsp;&nbsp;<a href="https://astra-flight-archive.vercel.app/"><img src="assets/kairo/24-horizon.svg" width="45%" alt="KAIRO · Horizon：黑洞与事件视界" /></a>
 </p>
 
 <!-- STRATA：WebGL 交互之旅 -->
