@@ -1,7 +1,7 @@
 """Build the self-contained GitHub profile header: python assets/gen_banner.py.
 
 The transparent atlas holds 80 rendered Blender poses in row-major order.
-The SVG timeline reuses resting and blinking frames. No scripts or remote
+The SVG timeline reuses resting and nodding frames. No scripts or remote
 dependencies are required to view it.
 """
 import base64
@@ -28,10 +28,10 @@ def atlas():
 
 
 def poses():
-    """20 fps: blink, follow a meteor, wave and wink, settle, blink."""
-    blink = list(range(1, 12))
-    frames = ([0] * 12 + blink + [0] * 13 + list(range(12, 80)) +
-              [0] * 22 + blink + [0] * 23)
+    """20 fps: nod, follow a meteor, wave, settle, nod. Both eyes stay open."""
+    nod = list(range(1, 12))
+    frames = ([0] * 12 + nod + [0] * 13 + list(range(12, 80)) +
+              [0] * 22 + nod + [0] * 23)
     assert len(frames) == IDLE_S * 20
     return ";".join(f"{-(i % COLS) * CELL_W} {-(i // COLS) * CELL_H}" for i in frames)
 
