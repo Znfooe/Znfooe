@@ -44,6 +44,25 @@
   <a href="https://blog.znfooe.top/"><img src="assets/frame-blog-home.svg" width="760" alt="Shirone × Znfooe 博客首页" /></a>
 </p>
 
+<!-- STRATA：WebGL 交互之旅 -->
+<p><img src="assets/strata/divider-strata.svg" alt="WEBGL JOURNEY" /></p>
+
+<p>
+  <a href="https://strata-expedition-eta.vercel.app/"><img src="assets/strata/btn-strata.svg" alt="打开 STRATA 交互网站" /></a>
+</p>
+
+<p>
+  <a href="https://strata-expedition-eta.vercel.app/#/journey"><img src="assets/strata/01-ascent.svg" width="45%" alt="STRATA · Ascent：雪岭与蓝色星环" /></a>&nbsp;&nbsp;&nbsp;<a href="https://strata-expedition-eta.vercel.app/#/journey"><img src="assets/strata/02-umbra.svg" width="45%" alt="STRATA · Umbra：沙海与金色黑洞" /></a>
+</p>
+
+<p>
+  <a href="https://strata-expedition-eta.vercel.app/#/journey"><img src="assets/strata/03-whiteout.svg" width="45%" alt="STRATA · Whiteout：冰晶隧道" /></a>&nbsp;&nbsp;&nbsp;<a href="https://strata-expedition-eta.vercel.app/#/journey"><img src="assets/strata/04-freefall.svg" width="45%" alt="STRATA · Freefall：引力漩涡" /></a>
+</p>
+
+<p>
+  <a href="https://strata-expedition-eta.vercel.app/#/exhibits/prism"><img src="assets/strata/05-fracture-lab.svg" width="45%" alt="STRATA · Fracture lab：晶体侧影" /></a>&nbsp;&nbsp;&nbsp;<a href="https://strata-expedition-eta.vercel.app/#/exhibits/echoes"><img src="assets/strata/06-echoes.svg" width="45%" alt="STRATA · Echoes：琥珀光丝" /></a>
+</p>
+
 <!-- 我的网站：中大纺织供应链 -->
 <p><img src="assets/divider-site.svg" alt="MY WEBSITE" /></p>
 
